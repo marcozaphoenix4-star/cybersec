@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+reports/
+recon_*.txt
+recon_*.json
+recon_*.html
+.DS_Store
